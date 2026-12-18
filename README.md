@@ -3,10 +3,10 @@
 **Strukturierte Arbeitsaufträge erstellen – evidenzbasiert, exportierbar, offline**
 
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE) [![Inhalte: CC BY-SA 4.0](https://img.shields.io/badge/Inhalte-CC%20BY--SA%204.0-blue.svg)](LICENSE-CONTENT.md)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue)](https://florianloyns.github.io/klare-auftraege/index.html)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue)](https://florianloyns.com/klare-auftraege/index.html)
 ![Keine Abhängigkeiten](https://img.shields.io/badge/Abh%C3%A4ngigkeiten-keine-brightgreen)
 
-Hier klicken zum Ausprobieren: [index.html](https://florianloyns.github.io/klare-auftraege/index.html)
+Hier klicken zum Ausprobieren: [index.html](https://florianloyns.com/klare-auftraege/index.html)
 
 <img src="docs/screenshot.png" alt="Klare Aufträge – Oberfläche" width="640">
 <img src="docs/screenshot-word-export.png" alt="Word-Export – Beispiel Arbeitsauftrag" width="640">
@@ -69,7 +69,7 @@ Dieses Tool gibt eine Struktur vor, die das erzwingt: Lernziel und Erfolgskriter
 
 ## Schnellstart
 
-1. [`index.html`](index.html) herunterladen oder [online testen](https://florianloyns.github.io/klare-auftraege/index.html)
+1. [`index.html`](index.html) herunterladen oder [online testen](https://florianloyns.com/klare-auftraege/index.html)
 2. Im Browser öffnen – funktioniert lokal ohne Server
 3. Ausfüllen, Vorschau prüfen, als Word exportieren
 
