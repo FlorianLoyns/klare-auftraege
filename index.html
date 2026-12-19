@@ -568,6 +568,9 @@ footer a { display: inline-block; padding: 12px 0; }
   input[type="checkbox"], input[type="radio"] { width: 20px; height: 20px; flex: none; }
 }
 @media (pointer: coarse), (max-width: 720px) { .task-item button { min-width: 44px; min-height: 44px; } }
+
+/* Fußzeile: Hausstandard, zwei Links mittig */
+footer, footer.site-foot { justify-content: center; gap: 8px; text-align: center; }
 </style>
 <script type="application/ld+json">
 {
@@ -860,9 +863,9 @@ footer a { display: inline-block; padding: 12px 0; }
   </div>
 
 <footer class="site-foot">
-  <a href="https://florianloyns.com/Impressum/" target="_blank" rel="noopener noreferrer">Impressum</a>
-  <a href="https://github.com/FlorianLoyns/klare-auftraege" target="_blank" rel="noopener noreferrer">GitHub</a>
-  <a href="https://www.linkedin.com/in/florianloyns/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <a href="https://florianloyns.com/">Weitere Werkzeuge</a>
+  <span aria-hidden="true">·</span>
+  <a href="https://florianloyns.com/Impressum/" target="_blank" rel="noopener noreferrer">Impressum &amp; Datenschutz</a>
 </footer>
 
 
